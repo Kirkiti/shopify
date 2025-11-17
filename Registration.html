@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="form.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body>
+    
+    <form action="">
+
+            <legend>Sign up with Shopify</legend> <br><br>
+            <label for="fullname">Full Name:</label>
+            <input type="text" placeholder="Enter Your Name" id="fullname" required>
+            <br><br>
+            <label for="username">Username:</label>
+            <input type="text" placeholder="Enter Your Username" id="username" required> 
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" placeholder="Eg., email@gmail.com" id="email" required>
+            <br><br>
+            <label for="password">password:</label>
+            <input type="password" id="password" placeholder="Enter Your password" required>
+            <br><br>
+            <label for="YOB">Birth Day:</label>
+            <input type="date" id="YOB" required>
+            <br><br>
+            <label for="dt">Date and Time:</label>
+            <input type="datetime-local" id="dt" required>
+            <br><br>
+            <label for="phone">Phone NO:</label>
+            <input type="tel" id="phone" placeholder="eg. 0720000000" required>
+            <br><br>
+            <label for="country">Country:</label>
+            <select name="" id="country">
+                <option value="" disabled>Choose one</option>
+                <option value="">Kenya</option>
+                <option value="">Tanzania</option>
+                <option value="">China</option>
+                <option value="">US</option>
+                <option value="">Japan</option>
+                <option value="">South Africa</option>
+            </select>
+            <h2>Choose Your Course</h2>
+            <input type="radio" id="web" name="Course" required>
+            <label for="web" >Web Development</label><br><br>
+            <input type="radio" id="Graphic" name="Course" required>
+            <label for="Graphic">Graphic Design</label><br><br>
+            <input type="radio" id="Animation" name="Course" required>
+            <label for="Animation">Animation</label>
+
+            <h2>Select Your Language:</h2>
+            <input type="checkbox" id="English" name="English">
+            <label for="English">English</label><br><br>
+            <input type="checkbox" id="Kiswahili" name="Kiswahili">
+            <label for="Kiswahili">Kiswahili</label><br> <br>
+            <input type="checkbox" id="Kikuyu" name="Kikuyu">
+            <label for="Kikuyu">Kikuyu</label><br><br>
+            <input type="checkbox" id="Luhya" name="Luhya">
+            <label for="Luhya">Luhya</label><br> <br>
+
+            <label for="message">Describe Yourself</label><br><br>
+            <textarea name="message" id="message" placeholder="Type here..." cols="30" rows="10"></textarea>
+            <br><br>
+            <button type="submit">Sign Up</button>
+
+
+    </form>
+
+
+
+</body>
+</html>
